@@ -1,0 +1,10 @@
+{
+  "id": "com.custom.ur7500.fluidwave",
+  "version": "1.0.0",
+  "vendor": "Custom",
+  "type": "web",
+  "main": "index.html",
+  "title": "Fluid Wave Home",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}
