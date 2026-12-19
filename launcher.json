@@ -1,0 +1,10 @@
+{
+  "accent": "#3BAAD4",
+  "settings": [
+    {"key": "fluidConcept", "type": "select", "label": "Fluid wave concept", "options": [{"value": "ripple", "label": "1. Ripple Pool"}, {"value": "aurora", "label": "2. Aurora Tide"}, {"value": "orb", "label": "3. Liquid Orb"}, {"value": "caustics", "label": "4. Underwater Caustics"}], "default": "ripple"},
+    {"key": "heroStyle", "type": "select", "label": "Hero style", "options": [{"value": "capsule", "label": "3D Liquid Capsule"}, {"value": "float", "label": "Minimal Float"}], "default": "capsule"},
+    {"key": "dockStyle", "type": "select", "label": "Dock geometry", "options": [{"value": "arc", "label": "Curved Arc"}, {"value": "bar", "label": "Liquid Bar"}], "default": "arc"},
+    {"key": "uiSounds", "type": "toggle", "label": "Interface sounds", "default": true},
+    {"key": "clock24", "type": "toggle", "label": "24-hour clock", "default": false}
+  ]
+}
